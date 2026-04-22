@@ -1,0 +1,58 @@
+device: "cuda:0"
+
+unet:
+  depth: 4
+  identity_path: "../unet_models/Best Depth 4/unet_identity_best.pth"
+
+system:
+  aperture_count: 4
+  mirror_distance_um: 15000.
+  output_distance_um: 42000.
+
+
+camera:
+  exposure_time_ms: 3
+  pixel_size_um: 5.3
+  inter_frame_delay_s: 0.15
+  width_pix: 1280
+  height_pix: 1024
+
+
+beam:
+  refractive_index: 1.00
+  radius_pix: 103
+  roc_pix_x: -7625
+  roc_pix_y: -7625
+  wavelength_um: 0.633
+  center_x: 576
+  center_y: 1674
+  propagation_angle_x_deg: 0
+  propagation_angle_y_deg: 8.3439
+
+
+slm:
+  aperture_size_pix: 217
+  lut_file: "slm6141_at633.lut"
+  resolution: "1920x1152"
+  width_pix: 1920
+  height_pix: 1152
+  pixel_size_um: 9.2
+  aperture_sites: [[576, 239], [576, 717], [576, 1196], [576, 1674]]
+
+
+output:
+  aperture_size_pix: 300
+  center_x: 581
+  center_y: 472
+  rotation_deg: 0.1
+
+
+background:
+  deflection_angle_deg: 0
+
+
+bpm:
+  aperture_size_pix: 256
+  r_abs: 0.6
+  max_step_length_um: 500
+  upscale_factor: 1
